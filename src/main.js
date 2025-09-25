@@ -57,8 +57,12 @@ class FlowFieldEffect {
       this.#height
     );
 
-    this.gradient.addColorStop('0.1', '#ff5c33');
-    this.gradient.addColorStop('0.9', '#ffff33');
+
+    this.gradient.addColorStop('0.1', '#F3E5D8');
+    this.gradient.addColorStop('0.5', '#B17E64');
+    this.gradient.addColorStop('0.8', '#CBFF00');
+    this.gradient.addColorStop('0.9', '#8D99AE');
+
   }
 
   #drawLine(angle, x, y) {
